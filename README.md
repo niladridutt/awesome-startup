@@ -185,6 +185,7 @@ Suggestions and contributions are always welcome; make sure you read the [contri
 - Nomadlist: The best cities to live and work remotely.
 - What’s It Like: Helping travelers figure out WHEN to go.
 - Nomad Jobs: The best remote jobs at the best startups.
+- [IMBA Wallet](https://imbawallet.com/): Instant travel eSIMs for 150+ countries, crypto-funded virtual Visa/Mastercard cards (Apple Pay & Google Pay), and ~20,000 global gift cards.
 
 # Discover Tools and Startups
 - Product Hunt: Curation of the best new products, every day.
