@@ -311,6 +311,7 @@ Suggestions and contributions are always welcome; make sure you read the [contri
 # Miscellaneous
 - Foundrs : Co-founder equity calculator.
 - Ad Spend Calculator: Should my startup pay to advertise?
+- [SmartBizCalc](https://smartbizcalc.com): 820+ free calculators for small businesses — self-employment tax, payroll, 1099 vs W-2, break-even, startup costs, quarterly tax, and contractor pricing. No sign-up required.
 - HowMuchToMakeAnApp: Calculate the cost of a mobile application.
 - App vs. Website: Should you build an app or website?
 - Pitcherific: Pitcherific helps you create, train, and improve your pitch.
