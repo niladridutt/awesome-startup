@@ -128,6 +128,7 @@ Suggestions and contributions are always welcome; make sure you read the [contri
 - Free Survey Creator: Create a survey. Get user feedback for free.
 - Batch: The first-ever 100% free engagement platform for mobile apps.
 - Helprace: Customer service tool. Free for up to 3 agents for small support teams.
+- [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 # Design Resources
 - Freebbble: High-quality design freebies from Dribbble.
