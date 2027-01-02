@@ -188,6 +188,7 @@ Suggestions and contributions are always welcome; make sure you read the [contri
 
 # Discover Tools and Startups
 - Product Hunt: Curation of the best new products, every day.
+- [WhiteLabelSaaS](https://whitelabelsaas.io): Free directory of 90+ white-label SaaS platforms for agencies with wholesale pricing and reseller margin math.
 - Angellist: Where the world meets startups.
 - Beta List: Discover and get early access to tomorrow’s startups.
 - StartupLi.st: Find. Follow. Recommend startups.
